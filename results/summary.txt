@@ -1,0 +1,105 @@
+== Setup ==
+M=2999  N=448  r=448  played=14  candidates=2985  density=4.3%
+||A||_F=54.76 (sqrt M = 54.76)  sigma_last=0.0117
+  played: Counter-Strike 2  12 h  w=2.59
+  played: Fallout: New Vegas  8 h  w=2.21
+  played: Terraria  132 h  w=4.89
+  played: Geometry Dash  630 h  w=6.45
+  played: Tom Clancy's Rainbow Six Siege  2 h  w=1.08
+  played: Fishing Planet  1 h  w=0.89
+  played: Undertale  1 h  w=0.5
+  played: GRIS  1 h  w=0.56
+  played: Freddy Fazbear's Pizzeria Simulator  1 h  w=0.89
+  played: Muse Dash  7 h  w=2.13
+  played: Among Us  11 h  w=2.51
+  played: Bloons TD 6  48 h  w=3.9
+  played: Incredibox  1 h  w=0.7
+  played: Minecraft Dungeons  1 h  w=0.58
+top-weight game: Geometry Dash  share raw=73.5% log=21.6%  ratio raw=969:1 log=12.9:1
+
+== Spectrum ==
+sigma_1..6: [23.94, 12.77, 11.75, 10.08, 9.52, 8.92]  sigma_1 energy share=19.1%
+k for 50/80/90/95%: 13 73 136 199
+energy at k=10/20/50: 46.1% 57.5% 73.7%
+
+== Table 1 (Eckart-Young) ==
+k=  5  E=35.6%  43.961 43.961  8.917 8.917  cols=49.52  rand=54.50
+k= 10  E=46.1%  40.223 40.223  6.685 6.685  cols=46.78  rand=54.10
+k= 20  E=57.5%  35.716 35.716  5.060 5.060  cols=42.42  rand=53.56
+k= 50  E=73.7%  28.110 28.110  3.206 3.206  cols=34.23  rand=51.43
+k=100  E=85.4%  20.921 20.921  2.176 2.176  cols=25.67  rand=48.39
+
+== Table 2 (singular vectors) ==
+v1 >= 0: True  u1 >= 0: True  cos(v1, mean row)=0.996
+d=1 sigma=23.94  + ['Action', 'Singleplayer', 'Adventure', 'Multiplayer']  - ['Lemmings', '360 Video', 'Coding', 'Economic']
+d=2 sigma=12.77  + ['Adventure', 'Story Rich', 'Indie', 'Puzzle']  - ['Multiplayer', 'Action', 'Shooter', 'FPS']
+d=3 sigma=11.75  + ['Simulation', 'Strategy', 'Sandbox', 'Building']  - ['Action', 'Adventure', 'Shooter', 'FPS']
+d=4 sigma=10.08  + ['Indie', 'Casual', 'Puzzle', 'First-Person']  - ['RPG', 'Open World', 'Fantasy', 'Adventure']
+d=5 sigma=9.52  + ['Action', 'Strategy', '2D', 'RPG']  - ['Open World', 'First-Person', 'Atmospheric', 'Horror']
+
+== Scores / Figure 2 ==
+sigma_1 share of E at k=20: 33.2%
+k=r vs raw cosine max diff: 9.7e-15
+ov50 >= 90% for all k >= 200
+k=2             ov10=  0.0% ov50=  4.0% rho=0.26 median=0.92 >0.5=99.7% souls-like in top10=0
+k=3             ov10=  0.0% ov50= 10.0% rho=0.51 median=0.80 >0.5=99.1% souls-like in top10=0
+k=5             ov10=  0.0% ov50=  2.0% rho=0.55 median=0.70 >0.5=92.9% souls-like in top10=0
+k=10            ov10=  0.0% ov50= 24.0% rho=0.75 median=0.59 >0.5=73.4% souls-like in top10=0
+k=20            ov10= 30.0% ov50= 36.0% rho=0.89 median=0.49 >0.5=48.0% souls-like in top10=1
+k=50            ov10= 60.0% ov50= 62.0% rho=0.96 median=0.40 >0.5=18.9% souls-like in top10=1
+k=100           ov10= 80.0% ov50= 76.0% rho=0.99 median=0.36 >0.5=9.7% souls-like in top10=0
+k=r             ov10=100.0% ov50=100.0% rho=1.00 median=0.32 >0.5=4.3% souls-like in top10=0
+k=20, drop v1   ov10= 20.0% ov50= 20.0% rho=0.36 median=0.02 >0.5=2.8% souls-like in top10=2
+k=r, drop v1    ov10= 50.0% ov50= 40.0% rho=0.44 median=0.00 >0.5=0.1% souls-like in top10=0
+
+== Table 3 (top 10) ==
+k=20
+   1. Ninja Kiwi Archive  0.833
+   2. Bloons TD 5  0.815
+   3. Timberman  0.814
+   4. ShellShock Live  0.810
+   5. Just Shapes & Beats  0.810
+   6. The Escapists 2  0.804
+   7. Tooth and Tail  0.799
+   8. King Arthur's Gold  0.796
+   9. Teenage Mutant Ninja Turtles: Shredder's Revenge  0.789
+  10. Cuphead  0.786
+k=r
+   1. Bloons TD 5  0.692
+   2. Just Shapes & Beats  0.683
+   3. Don't Starve Together  0.645
+   4. A Dance of Fire and Ice  0.629
+   5. The Escapists 2  0.611
+   6. The Survivalists  0.611
+   7. Worm.is: The Game  0.597
+   8. The Escapists  0.593
+   9. DJMAX RESPECT V  0.591
+  10. Green Hell  0.588
+k=r, drop v1
+   1. Just Shapes & Beats  0.581
+   2. A Dance of Fire and Ice  0.557
+   3. Bloons TD 5  0.518
+   4. Neon Beats  0.480
+   5. 140  0.466
+   6. Intralism  0.458
+   7. DJMAX RESPECT V  0.427
+   8. Don't Starve Together  0.422
+   9. Quaver  0.410
+  10. Bread & Fred  0.402
+
+== Table 4 (leave-one-out) ==
+k=5             trials=14 candidates=2986 median=2074 in top 50=0/14  ranks=[2607, 2489, 1163, 2116, 2115, 512, 2098, 2431, 1109, 1803, 442, 146, 2050, 2667]
+k=10            trials=14 candidates=2986 median=1741.5 in top 50=0/14  ranks=[2520, 2560, 1578, 1805, 2223, 999, 1680, 1803, 1129, 2214, 573, 236, 1412, 2033]
+k=20            trials=14 candidates=2986 median=1447 in top 50=0/14  ranks=[2145, 1840, 1001, 1201, 1757, 1377, 1679, 1014, 2298, 1517, 190, 59, 879, 2669]
+k=50            trials=14 candidates=2986 median=1040 in top 50=1/14  ranks=[1493, 1755, 811, 1158, 1245, 965, 1115, 913, 1618, 598, 183, 6, 307, 2624]
+k=100           trials=14 candidates=2986 median=1068.5 in top 50=0/14  ranks=[1384, 1641, 682, 1103, 1034, 1191, 1201, 773, 1859, 484, 251, 72, 201, 2584]
+k=r             trials=14 candidates=2986 median=1003.5 in top 50=0/14  ranks=[1287, 1528, 504, 1231, 919, 1186, 1088, 872, 1675, 435, 507, 54, 559, 2503]
+k=20, drop v1   trials=14 candidates=2986 median=1112.5 in top 50=1/14  ranks=[1912, 2881, 1146, 790, 1196, 1606, 926, 1079, 2401, 606, 42, 164, 65, 2747]
+k=r, drop v1    trials=14 candidates=2986 median=761.5 in top 50=1/14  ranks=[1511, 2940, 1042, 298, 470, 1515, 657, 866, 2232, 58, 83, 78, 8, 2640]
+hidden games: ['Counter-Strike 2', 'Fallout: New Vegas', 'Terraria', 'Geometry Dash', "Tom Clancy's Rainbow Six Siege", 'Fishing Planet', 'Undertale', 'GRIS', "Freddy Fazbear's Pizzeria Simulator", 'Muse Dash', 'Among Us', 'Bloons TD 6', 'Incredibox', 'Minecraft Dungeons']
+
+== Limitation ==
+FPS-tagged candidates: 522
+cos(p, CS2) at k=20: 0.53
+best FPS rank by k: {'5': 14, '10': 9, '20': 25, '50': 10, '100': 6, '448': 7}
+best FPS rank over all k >= 10: 5

@@ -1,0 +1,514 @@
+{
+ "k=5": {
+  "trials": 14,
+  "n_candidates": 2986,
+  "ranks": [
+   [
+    "Counter-Strike 2",
+    2607
+   ],
+   [
+    "Fallout: New Vegas",
+    2489
+   ],
+   [
+    "Terraria",
+    1163
+   ],
+   [
+    "Geometry Dash",
+    2116
+   ],
+   [
+    "Tom Clancy's Rainbow Six Siege",
+    2115
+   ],
+   [
+    "Fishing Planet",
+    512
+   ],
+   [
+    "Undertale",
+    2098
+   ],
+   [
+    "GRIS",
+    2431
+   ],
+   [
+    "Freddy Fazbear's Pizzeria Simulator",
+    1109
+   ],
+   [
+    "Muse Dash",
+    1803
+   ],
+   [
+    "Among Us",
+    442
+   ],
+   [
+    "Bloons TD 6",
+    146
+   ],
+   [
+    "Incredibox",
+    2050
+   ],
+   [
+    "Minecraft Dungeons",
+    2667
+   ]
+  ],
+  "median": 2074.0,
+  "hits50": 0
+ },
+ "k=10": {
+  "trials": 14,
+  "n_candidates": 2986,
+  "ranks": [
+   [
+    "Counter-Strike 2",
+    2520
+   ],
+   [
+    "Fallout: New Vegas",
+    2560
+   ],
+   [
+    "Terraria",
+    1578
+   ],
+   [
+    "Geometry Dash",
+    1805
+   ],
+   [
+    "Tom Clancy's Rainbow Six Siege",
+    2223
+   ],
+   [
+    "Fishing Planet",
+    999
+   ],
+   [
+    "Undertale",
+    1680
+   ],
+   [
+    "GRIS",
+    1803
+   ],
+   [
+    "Freddy Fazbear's Pizzeria Simulator",
+    1129
+   ],
+   [
+    "Muse Dash",
+    2214
+   ],
+   [
+    "Among Us",
+    573
+   ],
+   [
+    "Bloons TD 6",
+    236
+   ],
+   [
+    "Incredibox",
+    1412
+   ],
+   [
+    "Minecraft Dungeons",
+    2033
+   ]
+  ],
+  "median": 1741.5,
+  "hits50": 0
+ },
+ "k=20": {
+  "trials": 14,
+  "n_candidates": 2986,
+  "ranks": [
+   [
+    "Counter-Strike 2",
+    2145
+   ],
+   [
+    "Fallout: New Vegas",
+    1840
+   ],
+   [
+    "Terraria",
+    1001
+   ],
+   [
+    "Geometry Dash",
+    1201
+   ],
+   [
+    "Tom Clancy's Rainbow Six Siege",
+    1757
+   ],
+   [
+    "Fishing Planet",
+    1377
+   ],
+   [
+    "Undertale",
+    1679
+   ],
+   [
+    "GRIS",
+    1014
+   ],
+   [
+    "Freddy Fazbear's Pizzeria Simulator",
+    2298
+   ],
+   [
+    "Muse Dash",
+    1517
+   ],
+   [
+    "Among Us",
+    190
+   ],
+   [
+    "Bloons TD 6",
+    59
+   ],
+   [
+    "Incredibox",
+    879
+   ],
+   [
+    "Minecraft Dungeons",
+    2669
+   ]
+  ],
+  "median": 1447.0,
+  "hits50": 0
+ },
+ "k=50": {
+  "trials": 14,
+  "n_candidates": 2986,
+  "ranks": [
+   [
+    "Counter-Strike 2",
+    1493
+   ],
+   [
+    "Fallout: New Vegas",
+    1755
+   ],
+   [
+    "Terraria",
+    811
+   ],
+   [
+    "Geometry Dash",
+    1158
+   ],
+   [
+    "Tom Clancy's Rainbow Six Siege",
+    1245
+   ],
+   [
+    "Fishing Planet",
+    965
+   ],
+   [
+    "Undertale",
+    1115
+   ],
+   [
+    "GRIS",
+    913
+   ],
+   [
+    "Freddy Fazbear's Pizzeria Simulator",
+    1618
+   ],
+   [
+    "Muse Dash",
+    598
+   ],
+   [
+    "Among Us",
+    183
+   ],
+   [
+    "Bloons TD 6",
+    6
+   ],
+   [
+    "Incredibox",
+    307
+   ],
+   [
+    "Minecraft Dungeons",
+    2624
+   ]
+  ],
+  "median": 1040.0,
+  "hits50": 1
+ },
+ "k=100": {
+  "trials": 14,
+  "n_candidates": 2986,
+  "ranks": [
+   [
+    "Counter-Strike 2",
+    1384
+   ],
+   [
+    "Fallout: New Vegas",
+    1641
+   ],
+   [
+    "Terraria",
+    682
+   ],
+   [
+    "Geometry Dash",
+    1103
+   ],
+   [
+    "Tom Clancy's Rainbow Six Siege",
+    1034
+   ],
+   [
+    "Fishing Planet",
+    1191
+   ],
+   [
+    "Undertale",
+    1201
+   ],
+   [
+    "GRIS",
+    773
+   ],
+   [
+    "Freddy Fazbear's Pizzeria Simulator",
+    1859
+   ],
+   [
+    "Muse Dash",
+    484
+   ],
+   [
+    "Among Us",
+    251
+   ],
+   [
+    "Bloons TD 6",
+    72
+   ],
+   [
+    "Incredibox",
+    201
+   ],
+   [
+    "Minecraft Dungeons",
+    2584
+   ]
+  ],
+  "median": 1068.5,
+  "hits50": 0
+ },
+ "k=r": {
+  "trials": 14,
+  "n_candidates": 2986,
+  "ranks": [
+   [
+    "Counter-Strike 2",
+    1287
+   ],
+   [
+    "Fallout: New Vegas",
+    1528
+   ],
+   [
+    "Terraria",
+    504
+   ],
+   [
+    "Geometry Dash",
+    1231
+   ],
+   [
+    "Tom Clancy's Rainbow Six Siege",
+    919
+   ],
+   [
+    "Fishing Planet",
+    1186
+   ],
+   [
+    "Undertale",
+    1088
+   ],
+   [
+    "GRIS",
+    872
+   ],
+   [
+    "Freddy Fazbear's Pizzeria Simulator",
+    1675
+   ],
+   [
+    "Muse Dash",
+    435
+   ],
+   [
+    "Among Us",
+    507
+   ],
+   [
+    "Bloons TD 6",
+    54
+   ],
+   [
+    "Incredibox",
+    559
+   ],
+   [
+    "Minecraft Dungeons",
+    2503
+   ]
+  ],
+  "median": 1003.5,
+  "hits50": 0
+ },
+ "k=20, drop v1": {
+  "trials": 14,
+  "n_candidates": 2986,
+  "ranks": [
+   [
+    "Counter-Strike 2",
+    1912
+   ],
+   [
+    "Fallout: New Vegas",
+    2881
+   ],
+   [
+    "Terraria",
+    1146
+   ],
+   [
+    "Geometry Dash",
+    790
+   ],
+   [
+    "Tom Clancy's Rainbow Six Siege",
+    1196
+   ],
+   [
+    "Fishing Planet",
+    1606
+   ],
+   [
+    "Undertale",
+    926
+   ],
+   [
+    "GRIS",
+    1079
+   ],
+   [
+    "Freddy Fazbear's Pizzeria Simulator",
+    2401
+   ],
+   [
+    "Muse Dash",
+    606
+   ],
+   [
+    "Among Us",
+    42
+   ],
+   [
+    "Bloons TD 6",
+    164
+   ],
+   [
+    "Incredibox",
+    65
+   ],
+   [
+    "Minecraft Dungeons",
+    2747
+   ]
+  ],
+  "median": 1112.5,
+  "hits50": 1
+ },
+ "k=r, drop v1": {
+  "trials": 14,
+  "n_candidates": 2986,
+  "ranks": [
+   [
+    "Counter-Strike 2",
+    1511
+   ],
+   [
+    "Fallout: New Vegas",
+    2940
+   ],
+   [
+    "Terraria",
+    1042
+   ],
+   [
+    "Geometry Dash",
+    298
+   ],
+   [
+    "Tom Clancy's Rainbow Six Siege",
+    470
+   ],
+   [
+    "Fishing Planet",
+    1515
+   ],
+   [
+    "Undertale",
+    657
+   ],
+   [
+    "GRIS",
+    866
+   ],
+   [
+    "Freddy Fazbear's Pizzeria Simulator",
+    2232
+   ],
+   [
+    "Muse Dash",
+    58
+   ],
+   [
+    "Among Us",
+    83
+   ],
+   [
+    "Bloons TD 6",
+    78
+   ],
+   [
+    "Incredibox",
+    8
+   ],
+   [
+    "Minecraft Dungeons",
+    2640
+   ]
+  ],
+  "median": 761.5,
+  "hits50": 1
+ }
+}

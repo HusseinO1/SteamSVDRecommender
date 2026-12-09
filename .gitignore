@@ -1,0 +1,36 @@
+# Build output
+build/
+*.o
+*.obj
+*.exe
+
+# Qt Creator / IDE
+.qtcreator/
+*.user
+*.user.*
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large or personal data
+steamdb.min.json
+/profile.json
+games_old.json
+out/
+
+# Secrets
+.env
+*.key
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+report/*.tex
